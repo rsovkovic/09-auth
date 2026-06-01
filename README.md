@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📝 Note Hub
 
-## Getting Started
+A secure, high-performance web application designed for seamless personal note management and organization. **Note Hub** provides users with a private workspace to capture ideas, structure thoughts with dynamic tags, and instantly retrieve information through advanced filtering, all wrapped in a modern, mobile-first user interface.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Tech Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+![Next.js](https://img.shields.io/badge/Next.js_15-black?style=for-the-badge&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
+![CSS Modules](https://img.shields.io/badge/CSS__Modules-000000?style=for-the-badge&logo=css3)
+![Vercel](https://img.shields.io/badge/Deployed_on_Vercel-000000?style=for-the-badge&logo=vercel)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Core Features
 
-## Learn More
+* **🔒 Robust Authentication & Session Control**
+  Integrated secure user onboarding, login/logout workflows, and persistent session management to guarantee strict data privacy.
+  
+* **📂 Full CRUD Operations for Notes**
+  Enables users to create, read, update, and delete personal notes smoothly with real-time state updates.
 
-To learn more about Next.js, take a look at the following resources:
+* **🏷️ Smart Tagging System**
+  Allows efficient content organization using a flexible combination of predefined categories and custom, user-generated tags.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+* **🔍 Instant Search & Multi-Criteria Filtering**
+  Features full-text search capability and granular filtering, enabling users to isolate notes by title, body text, or specific tags within milliseconds.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* **👤 Dynamic Account Management**
+  Includes a dedicated profile section where users can securely view, manage, and update their personal credentials and account details.
 
-## Deploy on Vercel
+* **📱 Cross-Device Optimization**
+  Engineered with a responsive, mobile-first design philosophy using CSS Modules to ensure an adaptive and flawless UX across desktop, tablet, and smartphone screens.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Architecture & State Implementation
+
+* **State Management:** Leveraging `Zustand` for lightweight, predictable global state, eliminating unnecessary re-renders during intensive CRUD operations.
+* **API Communication:** Utilizing `Axios` instances with centralized interceptors for clean, reusable HTTP requests to backend REST endpoints.
